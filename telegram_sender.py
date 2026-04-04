@@ -1,7 +1,7 @@
 from telegram import Bot
 
-TOKEN = "8557749796:AAG-pE6MBmprGnHmmqtqEiSsSmBaOUpEegw"
-CHAT_ID = "-1002858420977"
+TOKEN = "******"
+CHAT_ID = "***"
 
 bot = Bot(TOKEN)
 
